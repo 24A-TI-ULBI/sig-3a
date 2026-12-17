@@ -1,0 +1,343 @@
+{
+  "type": "FeatureCollection",
+  "name": "714240010_DzakwanArya",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "metadata": {
+    "creator": "Dzakwan Arya",
+    "npm": "714240010",
+    "area": "Kawasan Universitas Logistik dan Bisnis Internasional (ULBI), Bandung",
+    "description": "Pemetaan konseptual fasilitas, jalur, dan zona kampus ULBI. Geometri perlu diverifikasi dengan survei lapangan atau digitasi citra sebelum digunakan sebagai data ukur."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-001",
+        "nama": "Gedung Rektorat",
+        "kategori": "Fasilitas Akademik",
+        "jenis": "Titik Lokasi",
+        "keterangan": "Pusat administrasi dan pimpinan universitas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5754,
+          -6.8738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-002",
+        "nama": "Perpustakaan",
+        "kategori": "Fasilitas Akademik",
+        "jenis": "Titik Lokasi",
+        "keterangan": "Fasilitas sumber belajar mahasiswa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57562,
+          -6.87361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-003",
+        "nama": "Student Center",
+        "kategori": "Kemahasiswaan",
+        "jenis": "Titik Lokasi",
+        "keterangan": "Area kegiatan dan organisasi mahasiswa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57516,
+          -6.87348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-004",
+        "nama": "Auditorium",
+        "kategori": "Fasilitas Umum",
+        "jenis": "Titik Lokasi",
+        "keterangan": "Ruang kegiatan, seminar, dan acara kampus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57586,
+          -6.87388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-005",
+        "nama": "Center of Technology",
+        "kategori": "Laboratorium",
+        "jenis": "Titik Lokasi",
+        "keterangan": "Fasilitas praktikum dan pengembangan teknologi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57592,
+          -6.87355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-006",
+        "nama": "Koridor Penghubung Area Akademik",
+        "kategori": "Akses Kampus",
+        "jenis": "Jalur",
+        "panjang_label": "Estimasi jalur internal",
+        "keterangan": "Jalur konseptual penghubung beberapa fasilitas"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5751,
+            -6.8739
+          ],
+          [
+            107.57528,
+            -6.87375
+          ],
+          [
+            107.57548,
+            -6.8736
+          ],
+          [
+            107.5757,
+            -6.87354
+          ],
+          [
+            107.57591,
+            -6.87355
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-007",
+        "nama": "Jalur Akses Sisi Kampus",
+        "kategori": "Akses Kampus",
+        "jenis": "Jalur",
+        "keterangan": "Garis ilustratif akses di sekitar area fasilitas"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              107.57502,
+              -6.87402
+            ],
+            [
+              107.57535,
+              -6.87412
+            ],
+            [
+              107.57572,
+              -6.87415
+            ]
+          ],
+          [
+            [
+              107.57572,
+              -6.87415
+            ],
+            [
+              107.57602,
+              -6.87402
+            ],
+            [
+              107.57612,
+              -6.87378
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-008",
+        "nama": "Zona Fasilitas Akademik",
+        "kategori": "Zona Kampus",
+        "jenis": "Area",
+        "status_data": "Sketsa konseptual",
+        "keterangan": "Area ilustratif di sekitar fasilitas akademik"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.5752,
+              -6.87395
+            ],
+            [
+              107.57565,
+              -6.87395
+            ],
+            [
+              107.57572,
+              -6.87362
+            ],
+            [
+              107.57535,
+              -6.87348
+            ],
+            [
+              107.57512,
+              -6.87368
+            ],
+            [
+              107.5752,
+              -6.87395
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-009",
+        "nama": "Zona Kegiatan Mahasiswa",
+        "kategori": "Zona Kampus",
+        "jenis": "Area",
+        "status_data": "Sketsa konseptual",
+        "keterangan": "Area ilustratif untuk fasilitas kemahasiswaan"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.57498,
+              -6.8736
+            ],
+            [
+              107.57518,
+              -6.8736
+            ],
+            [
+              107.57525,
+              -6.87338
+            ],
+            [
+              107.57502,
+              -6.8733
+            ],
+            [
+              107.5749,
+              -6.87345
+            ],
+            [
+              107.57498,
+              -6.8736
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-010",
+        "nama": "Zona Auditorium dan Laboratorium",
+        "kategori": "Zona Kampus",
+        "jenis": "Area",
+        "status_data": "Sketsa konseptual",
+        "keterangan": "Area ilustratif fasilitas umum dan laboratorium"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.57572,
+              -6.87402
+            ],
+            [
+              107.57608,
+              -6.87402
+            ],
+            [
+              107.57618,
+              -6.8737
+            ],
+            [
+              107.57588,
+              -6.87348
+            ],
+            [
+              107.57568,
+              -6.87365
+            ],
+            [
+              107.57572,
+              -6.87402
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_objek": "ULBI-011",
+        "nama": "Sebaran Fasilitas Kampus",
+        "kategori": "Inventaris Spasial",
+        "jenis": "Kumpulan Titik",
+        "keterangan": "Kumpulan titik referensi fasilitas ULBI"
+      },
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            107.5754,
+            -6.8738
+          ],
+          [
+            107.57562,
+            -6.87361
+          ],
+          [
+            107.57516,
+            -6.87348
+          ],
+          [
+            107.57586,
+            -6.87388
+          ],
+          [
+            107.57592,
+            -6.87355
+          ]
+        ]
+      }
+    }
+  ]
+}
