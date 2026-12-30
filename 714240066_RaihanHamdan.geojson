@@ -1,0 +1,796 @@
+{
+  "type": "FeatureCollection",
+  "name": "ULBI Campus Map",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/7560705",
+      "properties": {
+        "osm_id": "relation/7560705",
+        "name": "FLTB",
+        "category": "building",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.57617,
+              -6.872488
+            ],
+            [
+              107.576099,
+              -6.87295
+            ],
+            [
+              107.576443,
+              -6.873003
+            ],
+            [
+              107.576515,
+              -6.872541
+            ],
+            [
+              107.57617,
+              -6.872488
+            ]
+          ],
+          [
+            [
+              107.576193,
+              -6.872875
+            ],
+            [
+              107.57623,
+              -6.872606
+            ],
+            [
+              107.576409,
+              -6.872631
+            ],
+            [
+              107.576372,
+              -6.872899
+            ],
+            [
+              107.576193,
+              -6.872875
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/7560706",
+      "properties": {
+        "osm_id": "relation/7560706",
+        "name": "RAFLESIA",
+        "category": "building",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576816,
+              -6.872181
+            ],
+            [
+              107.576749,
+              -6.872629
+            ],
+            [
+              107.577072,
+              -6.872676
+            ],
+            [
+              107.577138,
+              -6.872229
+            ],
+            [
+              107.576816,
+              -6.872181
+            ]
+          ],
+          [
+            [
+              107.577013,
+              -6.872534
+            ],
+            [
+              107.576858,
+              -6.872512
+            ],
+            [
+              107.576887,
+              -6.872303
+            ],
+            [
+              107.577042,
+              -6.872325
+            ],
+            [
+              107.577013,
+              -6.872534
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/7560707",
+      "properties": {
+        "osm_id": "relation/7560707",
+        "name": "SIT",
+        "category": "building",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575227,
+              -6.873583
+            ],
+            [
+              107.575786,
+              -6.873628
+            ],
+            [
+              107.575816,
+              -6.873262
+            ],
+            [
+              107.575257,
+              -6.873216
+            ],
+            [
+              107.575227,
+              -6.873583
+            ]
+          ],
+          [
+            [
+              107.575624,
+              -6.873527
+            ],
+            [
+              107.57536,
+              -6.873498
+            ],
+            [
+              107.575374,
+              -6.873368
+            ],
+            [
+              107.575639,
+              -6.873397
+            ],
+            [
+              107.575624,
+              -6.873527
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/7560708",
+      "properties": {
+        "osm_id": "relation/7560708",
+        "name": "ANGGREK",
+        "category": "building",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575464,
+              -6.873016
+            ],
+            [
+              107.575838,
+              -6.873056
+            ],
+            [
+              107.575888,
+              -6.872596
+            ],
+            [
+              107.575514,
+              -6.872556
+            ],
+            [
+              107.575464,
+              -6.873016
+            ]
+          ],
+          [
+            [
+              107.575762,
+              -6.872942
+            ],
+            [
+              107.575571,
+              -6.872919
+            ],
+            [
+              107.575604,
+              -6.87265
+            ],
+            [
+              107.575796,
+              -6.872673
+            ],
+            [
+              107.575762,
+              -6.872942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239520",
+      "properties": {
+        "osm_id": "way/523239520",
+        "name": "GANDARIA",
+        "category": "building",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575185,
+              -6.873989
+            ],
+            [
+              107.575175,
+              -6.874066
+            ],
+            [
+              107.575339,
+              -6.874088
+            ],
+            [
+              107.57535,
+              -6.874011
+            ],
+            [
+              107.575185,
+              -6.873989
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239522",
+      "properties": {
+        "osm_id": "way/523239522",
+        "name": "GANDARIA",
+        "category": "building",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575021,
+              -6.873851
+            ],
+            [
+              107.57501,
+              -6.873947
+            ],
+            [
+              107.575147,
+              -6.873962
+            ],
+            [
+              107.575158,
+              -6.873866
+            ],
+            [
+              107.575021,
+              -6.873851
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239524",
+      "properties": {
+        "osm_id": "way/523239524",
+        "name": "GANDARIA",
+        "category": "building",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575193,
+              -6.873752
+            ],
+            [
+              107.575035,
+              -6.873743
+            ],
+            [
+              107.575031,
+              -6.873819
+            ],
+            [
+              107.575189,
+              -6.873827
+            ],
+            [
+              107.575193,
+              -6.873752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239526",
+      "properties": {
+        "osm_id": "way/523239526",
+        "name": "GANDARIA",
+        "category": "building",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575421,
+              -6.873861
+            ],
+            [
+              107.575189,
+              -6.873827
+            ],
+            [
+              107.575176,
+              -6.873917
+            ],
+            [
+              107.575408,
+              -6.873951
+            ],
+            [
+              107.575421,
+              -6.873861
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239527",
+      "properties": {
+        "osm_id": "way/523239527",
+        "name": "POS SATPAM",
+        "category": "security",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575896,
+              -6.874124
+            ],
+            [
+              107.575869,
+              -6.874279
+            ],
+            [
+              107.575959,
+              -6.874294
+            ],
+            [
+              107.575986,
+              -6.87414
+            ],
+            [
+              107.575896,
+              -6.874124
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239529",
+      "properties": {
+        "osm_id": "way/523239529",
+        "name": "REKTORAT",
+        "category": "administration",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575851,
+              -6.873746
+            ],
+            [
+              107.575539,
+              -6.873691
+            ],
+            [
+              107.575507,
+              -6.873869
+            ],
+            [
+              107.575818,
+              -6.873925
+            ],
+            [
+              107.575851,
+              -6.873746
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239530",
+      "properties": {
+        "osm_id": "way/523239530",
+        "name": "AUDITORIUM",
+        "category": "auditorium",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576285,
+              -6.873323
+            ],
+            [
+              107.576027,
+              -6.873281
+            ],
+            [
+              107.575966,
+              -6.87366
+            ],
+            [
+              107.576223,
+              -6.873701
+            ],
+            [
+              107.576285,
+              -6.873323
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239532",
+      "properties": {
+        "osm_id": "way/523239532",
+        "name": "OLAHRAGA",
+        "category": "sports_facility",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576542,
+              -6.873163
+            ],
+            [
+              107.576505,
+              -6.873439
+            ],
+            [
+              107.576812,
+              -6.873479
+            ],
+            [
+              107.576848,
+              -6.873203
+            ],
+            [
+              107.576542,
+              -6.873163
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239534",
+      "properties": {
+        "osm_id": "way/523239534",
+        "name": null,
+        "category": "building_unnamed",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576655,
+              -6.87299
+            ],
+            [
+              107.576653,
+              -6.873059
+            ],
+            [
+              107.576689,
+              -6.873061
+            ],
+            [
+              107.576692,
+              -6.872991
+            ],
+            [
+              107.576655,
+              -6.87299
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239536",
+      "properties": {
+        "osm_id": "way/523239536",
+        "name": null,
+        "category": "building_unnamed",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576738,
+              -6.872796
+            ],
+            [
+              107.576673,
+              -6.872787
+            ],
+            [
+              107.576652,
+              -6.872941
+            ],
+            [
+              107.576717,
+              -6.87295
+            ],
+            [
+              107.576738,
+              -6.872796
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239538",
+      "properties": {
+        "osm_id": "way/523239538",
+        "name": "LAPANG TENNIS",
+        "category": "sports_facility",
+        "building": true,
+        "sport": "tennis",
+        "leisure": "pitch"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576867,
+              -6.873034
+            ],
+            [
+              107.57699,
+              -6.873052
+            ],
+            [
+              107.577028,
+              -6.872793
+            ],
+            [
+              107.576905,
+              -6.872776
+            ],
+            [
+              107.576867,
+              -6.873034
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239540",
+      "properties": {
+        "osm_id": "way/523239540",
+        "name": "LAPANG TENNIS",
+        "category": "sports_facility",
+        "building": true,
+        "sport": "tennis",
+        "leisure": "pitch"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576765,
+              -6.872756
+            ],
+            [
+              107.576728,
+              -6.873014
+            ],
+            [
+              107.576867,
+              -6.873034
+            ],
+            [
+              107.576905,
+              -6.872776
+            ],
+            [
+              107.576765,
+              -6.872756
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239541",
+      "properties": {
+        "osm_id": "way/523239541",
+        "name": null,
+        "category": "building_unnamed",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576038,
+              -6.872793
+            ],
+            [
+              107.575938,
+              -6.872766
+            ],
+            [
+              107.575912,
+              -6.872861
+            ],
+            [
+              107.576013,
+              -6.872888
+            ],
+            [
+              107.576038,
+              -6.872793
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523239543",
+      "properties": {
+        "osm_id": "way/523239543",
+        "name": null,
+        "category": "building_unnamed",
+        "building": true,
+        "sport": null,
+        "leisure": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576009,
+              -6.872631
+            ],
+            [
+              107.575966,
+              -6.872721
+            ],
+            [
+              107.576065,
+              -6.872767
+            ],
+            [
+              107.576108,
+              -6.872677
+            ],
+            [
+              107.576009,
+              -6.872631
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
